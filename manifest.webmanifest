@@ -1,7 +1,7 @@
 {
-    "name":  "Demo",
-    "short_name":  "Demo",
-    "description":  "Planner mẫu: công việc, thói quen và nhắc nhở",
+    "name":  "Mây Mơ",
+    "short_name":  "Mây Mơ",
+    "description":  "Sổ tay mộng mơ: công việc, thói quen và nhắc nhở",
     "lang":  "vi",
     "start_url":  "/",
     "scope":  "/",
