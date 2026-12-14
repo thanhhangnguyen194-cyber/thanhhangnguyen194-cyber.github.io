@@ -1,0 +1,44 @@
+{
+    "name":  "Demo",
+    "short_name":  "Demo",
+    "description":  "Planner mẫu: công việc, thói quen và nhắc nhở",
+    "lang":  "vi",
+    "start_url":  "/",
+    "scope":  "/",
+    "display":  "standalone",
+    "orientation":  "portrait",
+    "background_color":  "#FFF7FA",
+    "theme_color":  "#FFF7FA",
+    "icons":  [
+                  {
+                      "purpose":  "any",
+                      "type":  "image/png",
+                      "sizes":  "192x192",
+                      "src":  "/icons/logo-192.png"
+                  },
+                  {
+                      "purpose":  "any",
+                      "type":  "image/png",
+                      "sizes":  "512x512",
+                      "src":  "/icons/logo-512.png"
+                  },
+                  {
+                      "purpose":  "maskable",
+                      "type":  "image/png",
+                      "sizes":  "512x512",
+                      "src":  "/icons/maskable-512.png"
+                  }
+              ],
+    "shortcuts":  [
+                      {
+                          "name":  "Thêm việc",
+                          "url":  "/#/work",
+                          "icons":  [
+                                        {
+                                            "src":  "/icons/full-192.png",
+                                            "sizes":  "192x192"
+                                        }
+                                    ]
+                      }
+                  ]
+}
